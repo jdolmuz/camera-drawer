@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 222 284" role="img" aria-labelledby="title desc">
+  <title id="title">RetroBoy camera</title>
+  <desc id="desc">A buttery pale yellow pocket pixel camera with a green-grey dithered mountain viewfinder, D-pad, red A button and speaker.</desc>
+  <defs>
+    <linearGradient id="rb-body" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#fff3b1"/><stop offset=".18" stop-color="#dfd088"/><stop offset=".52" stop-color="#c1b36b"/><stop offset=".8" stop-color="#8f844c"/><stop offset="1" stop-color="#5e5838"/>
+    </linearGradient>
+    <linearGradient id="rb-face" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff2af"/><stop offset=".45" stop-color="#d6c678"/><stop offset="1" stop-color="#9c914f"/>
+    </linearGradient>
+    <linearGradient id="rb-red" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#ff7860"/><stop offset=".28" stop-color="#d84631"/><stop offset=".76" stop-color="#9c211e"/><stop offset="1" stop-color="#55151b"/></linearGradient>
+    <linearGradient id="rb-screen" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#a8b68d"/><stop offset=".5" stop-color="#758d70"/><stop offset="1" stop-color="#435b4d"/></linearGradient>
+    <radialGradient id="rb-lens" cx="27%" cy="16%" r="90%"><stop stop-color="#edf5ce"/><stop offset=".12" stop-color="#96b39c"/><stop offset=".34" stop-color="#365f62"/><stop offset=".68" stop-color="#111f27"/><stop offset="1" stop-color="#05090c"/></radialGradient>
+    <pattern id="rb-speaker" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.2" fill="#302f1e"/></pattern>
+    <pattern id="rb-pixels" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="none"/><rect x="0" y="0" width="2" height="2" fill="#d1d9ae" opacity=".25"/><rect x="4" y="3" width="2" height="2" fill="#263c35" opacity=".32"/></pattern>
+  </defs>
+
+  <!-- casing and soft bevels -->
+  <rect x="8" y="8" width="206" height="268" rx="23" fill="#4f492e" stroke="#f9edb6" stroke-width="2"/>
+  <rect x="10.5" y="10.5" width="201" height="263" rx="20" fill="url(#rb-body)" stroke="#71683c" stroke-width="2"/>
+  <path d="M30 12h162q17 0 17 18v213q0 26-23 26H33q-20 0-20-21V34q0-22 17-22Z" fill="url(#rb-face)"/>
+  <path d="M29 13h161q17 0 17 17" fill="none" stroke="#fff9cb" stroke-opacity=".72" stroke-width="3"/>
+  <path d="M13 247q0 23 21 24h161" fill="none" stroke="#625b35" stroke-width="4" opacity=".55"/>
+  <text x="24" y="25" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="700" letter-spacing="2.2" fill="#514a2e">RetroBoy</text>
+  <text x="162" y="25" font-family="Arial, Helvetica, sans-serif" font-size="6" letter-spacing="1" fill="#74683d">PIXEL / 04</text>
+
+  <!-- green-grey LCD -->
+  <g>
+    <rect x="25" y="34" width="172" height="103" rx="9" fill="#6c633c" stroke="#f7eaa7" stroke-width="2"/>
+    <rect x="30" y="39" width="162" height="93" rx="5" fill="#283c35" stroke="#3b4732" stroke-width="3"/>
+    <rect x="34" y="43" width="154" height="85" fill="url(#rb-screen)"/>
+    <!-- dithered pixel landscape -->
+    <path d="M34 102 60 77l17 17 25-30 25 30 16-16 39 31v19H34Z" fill="#435b4d"/>
+    <path d="M34 112 66 91l14 11 21-19 28 20 17-12 42 23v14H34Z" fill="#2e493e"/>
+    <path d="M34 88h154v4H34z" fill="#91a984" opacity=".55"/>
+    <circle cx="149" cy="62" r="14" fill="#d4d99c"/>
+    <path d="M149 43v6M149 75v6M130 62h7M161 62h7M136 49l4 4M158 71l4 4M162 49l-4 4M140 71l-4 4" stroke="#d4d99c" stroke-width="2"/>
+    <path d="M34 43h154v85H34Z" fill="url(#rb-pixels)"/>
+    <path d="M40 51h28" stroke="#eef4ca" stroke-opacity=".6" stroke-width="2"/>
+    <text x="43" y="119" font-family="monospace" font-size="6" letter-spacing="1" fill="#e1e8b8">LIVE 128×112</text>
+    <rect x="173" y="48" width="9" height="4" fill="#dce6ae"/>
+  </g>
+
+  <!-- control island -->
+  <text x="27" y="157" font-family="Arial, Helvetica, sans-serif" font-size="6" letter-spacing="1.3" fill="#73663b">BRIGHTNESS / CONTRAST</text>
+  <g transform="translate(56 186)">
+    <rect x="-18" y="-18" width="36" height="36" rx="9" fill="#635c37" stroke="#f6e8a9" stroke-opacity=".75" stroke-width="2"/>
+    <path d="M-6-18h12v12H18V6H6v12H-6V6h-12V-6h12Z" fill="#34382e" stroke="#20251e" stroke-width="2"/>
+    <path d="M0-12v24M-12 0h24" stroke="#a9a267" stroke-width="2" opacity=".6"/>
+    <circle r="4" fill="#d7cb83" stroke="#49482f"/>
+    <path d="M-3-1 0-6l3 5" fill="none" stroke="#f1eab2" stroke-width="1.5"/>
+  </g>
+  <text x="31" y="217" font-family="monospace" font-size="7" fill="#6c603a">+ / −</text>
+
+  <!-- A and Start controls -->
+  <g transform="translate(159 178)">
+    <circle r="22" fill="#6b573c" stroke="#f6e7a5" stroke-width="2"/>
+    <circle r="16" fill="url(#rb-red)" stroke="#76231e" stroke-width="2"/>
+    <path d="M-9-8q8-7 16 0" fill="none" stroke="#ffad8e" stroke-width="2" stroke-linecap="round"/>
+    <text x="-5" y="5" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#ffe8bf">A</text>
+  </g>
+  <g transform="translate(159 220)">
+    <rect x="-25" y="-10" width="50" height="20" rx="7" fill="#605735" stroke="#eee0a0" stroke-width="1.5"/>
+    <rect x="-19" y="-6" width="38" height="12" rx="4" fill="#32382e"/>
+    <text x="-14" y="3" font-family="Arial, Helvetica, sans-serif" font-size="6.5" font-weight="700" letter-spacing="1" fill="#ece4ae">START</text>
+  </g>
+
+  <!-- speaker and lens -->
+  <rect x="26" y="236" width="62" height="18" rx="6" fill="#8e814a" stroke="#eee2a3" stroke-width="1.5"/>
+  <rect x="31" y="240" width="52" height="10" rx="4" fill="url(#rb-speaker)"/>
+  <g transform="translate(165 251)">
+    <circle r="16" fill="#5c5332" stroke="#f1e4a3" stroke-width="2"/>
+    <circle r="12" fill="#1c2628" stroke="#35372b" stroke-width="2"/>
+    <circle r="9" fill="url(#rb-lens)" stroke="#13191c" stroke-width="1.5"/>
+    <circle r="10.5" fill="none" stroke="#d2c783" stroke-opacity=".62" stroke-width="1" stroke-dasharray="1 3"/>
+    <path d="M-6-5Q-2-9 4-8" stroke="#efffe1" stroke-opacity=".8" stroke-width="2" fill="none" stroke-linecap="round"/>
+  </g>
+  <circle cx="193" cy="149" r="4" fill="#b02f25" stroke="#f4d995" stroke-width="1.5"/>
+  <text x="26" y="266" font-family="monospace" font-size="5.5" letter-spacing=".9" fill="#776a3d">30 PHOTOS / CARTRIDGE</text>
+</svg>
